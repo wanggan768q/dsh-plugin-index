@@ -570,6 +570,18 @@
       },
       "versions": [
         {
+          "version": "0.3.2",
+          "publishTimestamp": 1796559312,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/Panmax/dsh-next-step-suggestion",
+            "commit": "42b72d412c4f2afff51090dba09897cf1f7d510d"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.1 <0.3.0-0"
+          }
+        },
+        {
           "version": "0.3.1",
           "publishTimestamp": 1795092963,
           "source": {

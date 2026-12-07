@@ -19,7 +19,7 @@ https://wanggan768q.github.io/dsh-plugin-index/index.json
 |---|---|---|
 | `dsh-discover-agents` — 工作区 Agent 发现 | 1.3.0 | [wanggan768q/dsh-discover-agents](https://github.com/wanggan768q/dsh-discover-agents) @ `186386d26d2750ab21b39740f936d5a3567a7afb` |
 | `dsh-image-gen` — 图像工坊 | 0.12.6 | npm：`dsh-image-gen`；[源码](https://github.com/shanliuling/dsh-image-gen) |
-| `dsh-next-step-suggestion` | 0.3.1 | [Panmax/dsh-next-step-suggestion](https://github.com/Panmax/dsh-next-step-suggestion) @ `f16ad4b0a9277efbc6958e57861f655e9164d327` |
+| `dsh-next-step-suggestion` | 0.3.2 | [Panmax/dsh-next-step-suggestion](https://github.com/Panmax/dsh-next-step-suggestion) @ `42b72d412c4f2afff51090dba09897cf1f7d510d` |
 <!-- plugin-table:end -->
 
 `dsh-discover-agents` 未发布到 npm，只能从 Git 提交安装；索引里的版本固定到具体提交，因此内容不会随分支漂移。
